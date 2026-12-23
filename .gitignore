@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+
+# Build results
+dist/
+out/
+site/
+jet-engine.html
+
+# Local only: deployment and promo material
+scripts/publish.mjs
+scripts/cost-card.mjs
+video/
+.env*

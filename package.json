@@ -1,0 +1,36 @@
+{
+  "name": "jet-engine",
+  "version": "1.0.0",
+  "description": "A turbofan engine calculated, drawn, built and started in the browser. Every part is generated from code.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5199",
+    "build": "vite build --base=./",
+    "site": "npm run standalone && node scripts/site.mjs",
+    "standalone": "npm run build && node scripts/standalone.mjs"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "procedural",
+    "jet-engine",
+    "turbofan",
+    "3d",
+    "ai"
+  ],
+  "author": "Ivan Olyanskiy (https://ivol.pro)",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0",
+    "vite": "^8.4.5"
+  },
+  "private": true,
+  "homepage": "https://sponli.com/engine/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oiv-an/jet-engine.git"
+  }
+}
